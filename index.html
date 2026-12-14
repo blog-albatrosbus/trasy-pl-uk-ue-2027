@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Przewodnik Przepraw i Tras PL – UK / UE 2026–2027 | Kalkulator Czasu Przejazdu</title>
+  <meta name="description" content="Kalkulator czasu przejazdu busem z Polski do Wielkiej Brytanii, Holandii, Niemiec i Belgii oraz praktyczne poradniki odprawy granicznej na sezon 2026/2027.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="nav-bar">
+        <a class="logo" href="index.html">Trasy <em>PL–UK–UE 2027</em></a>
+        <nav aria-label="Nawigacja">
+          <a class="active" href="index.html">Kalkulator trasy</a>
+          <a href="podroz-busem-do-anglii-2027.html">Anglia 2027</a>
+          <a href="paczki-i-przeprowadzki-uk.html">Paczki UK</a>
+          <a href="wyjazd-do-holandii-schengen.html">Holandia</a>
+          <a href="niemcy-belgia-przejazdy.html">Niemcy i Belgia</a>
+        </nav>
+      </div>
+      <div class="hero">
+        <h1>Planer przejazdów lądowych z Polski do Wielkiej Brytanii, Holandii, Niemiec i Belgii</h1>
+        <p>Oszacuj dystans, orientacyjny czas przejazdu door-to-door oraz sprawdź aktualne procedury graniczne na przełomie 2026 i 2027 roku.</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="tool-box" aria-label="Kalkulator czasu przejazdu">
+      <h2>Kalkulator dystansu i czasu podróży busem (PL → UK / UE)</h2>
+      <p class="sub">Wybierz region wyjazdu w Polsce oraz docelowy kierunek za granicą, aby sprawdzić orientacyjny czas przejazdu wraz z postojami i przeprawą.</p>
+      <div class="controls">
+        <label class="ctrl">
+          Region wyjazdu (Polska)
+          <select id="origin">
+            <option value="0">Dolny Śląsk / Lubuskie (Wrocław, Zielona Góra)</option>
+            <option value="2">Śląsk / Wielkopolska (Katowice, Poznań)</option>
+            <option value="3.5">Mazowsze / Łódzkie / Małopolska (Warszawa, Kraków)</option>
+            <option value="5">Podkarpacie / Lubelskie (Rzeszów, Lublin, Zamość)</option>
+          </select>
+        </label>
+        <label class="ctrl">
+          Kierunek docelowy
+          <select id="dest">
+            <option value="uk-london">Wielka Brytania – Londyn / południe Anglii</option>
+            <option value="uk-midlands">Wielka Brytania – Birmingham / Manchester / Leeds</option>
+            <option value="nl">Holandia – Brabancja / Randstad (Eindhoven, Rotterdam)</option>
+            <option value="be">Belgia – Flandria / Bruksela (Antwerpia, Bruksela)</option>
+            <option value="de">Niemcy Zachodnie – Zagłębie Ruhry / Hesja</option>
+          </select>
+        </label>
+        <label class="ctrl">
+          Wariant przeprawy (dla UK)
+          <select id="crossing">
+            <option value="0">Eurotunnel LeShuttle (Coquelles – Folkestone, ~35 min)</option>
+            <option value="1.5">Prom morski (Calais / Dunkierka – Dover, ~90–120 min)</option>
+          </select>
+        </label>
+      </div>
+      <div class="output" id="calcOut" aria-live="polite"></div>
+    </section>
+
+    <section class="grid" aria-label="Poradniki trasowe">
+      <article class="card">
+        <div>
+          <span class="pill">Wielka Brytania • 2027</span>
+          <h3>Podróż busem do Anglii w 2027 roku: Eurotunnel, odprawa UK ETA i rozkład korytarzy M20/M1/M6</h3>
+          <p>Kompletny przewodnik dla pasażerów jadących z Polski do Anglii i Walii – od przygotowania paszportu biometrycznego po zjazd na brytyjskie autostrady.</p>
+        </div>
+        <a class="more" href="podroz-busem-do-anglii-2027.html">Czytaj poradnik →</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="pill">Przesyłki i cło UK</span>
+          <h3>Paczki i przeprowadzki między Polską a Wielką Brytanią: procedura ToR1 i zakazy DEFRA</h3>
+          <p>Jak poprawnie spakować kartony 5-warstwowe, uzyskać numer URN i uniknąć konfiskaty produktów spożywczych podczas kontroli granicznej.</p>
+        </div>
+        <a class="more" href="paczki-i-przeprowadzki-uk.html">Czytaj poradnik →</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="pill">Holandia • Schengen</span>
+          <h3>Wyjazd do Holandii w 2027 roku: kontrole na granicy z Niemcami i precyzja kodów pocztowych NL</h3>
+          <p>Dlaczego mObywatel nie zastąpi dowodu osobistego na granicy oraz jak pełny 6-znakowy kod pocztowy przyspiesza odbiór spod adresu.</p>
+        </div>
+        <a class="more" href="wyjazd-do-holandii-schengen.html">Czytaj poradnik →</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="pill">Niemcy i Belgia</span>
+          <h3>Przejazdy do Niemiec i Belgii bez przesiadek: obwodnice, strefy ekologiczne i bagaż</h3>
+          <p>Praktyczne porównanie dojazdu door-to-door z podróżą własnym autem przez niemieckie Umweltzone i belgijskie strefy LEZ.</p>
+        </div>
+        <a class="more" href="niemcy-belgia-przejazdy.html">Czytaj poradnik →</a>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Przewodnik Przepraw i Tras PL – UK / UE 2026–2027</span>
+      <span>Informator niezależny dla pasażerów tras międzynarodowych</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var orig = document.getElementById('origin');
+      var dest = document.getElementById('dest');
+      var cross = document.getElementById('crossing');
+      var out = document.getElementById('calcOut');
+
+      var base = {
+        'uk-london': { km: 1420, hrs: 17.5, note: 'Wymagany paszport biometryczny + UK ETA lub aktywne konto UKVI (eVisa).', uk: true },
+        'uk-midlands': { km: 1680, hrs: 20.5, note: 'Trasa po wjeździe do UK prowadzi przez M20 → M25 → M1/M40/M6. Wymagany paszport + UK ETA/eVisa.', uk: true },
+        'nl': { km: 860, hrs: 10.5, note: 'Wjazd w strefie Schengen – wymagany fizyczny dowód osobisty lub paszport + 6-znakowy kod pocztowy NL.', uk: false },
+        'be': { km: 980, hrs: 12.0, note: 'Strefy LEZ w Brukseli, Antwerpii i Gandawie kontrolowane kamerami ANPR; pamiętaj o 4-cyfrowym kodzie pocztowym BE.', uk: false },
+        'de': { km: 720, hrs: 9.0, note: 'Kontrole wyrywkowe Bundespolizei na granicy – zabierz fizyczny dowód osobisty lub paszport.', uk: false }
+      };
+
+      function calc() {
+        var o = parseFloat(orig.value);
+        var d = base[dest.value];
+        var extraCross = d.uk ? parseFloat(cross.value) : 0;
+        var totalKm = Math.round(d.km + o * 90);
+        var minH = Math.round(d.hrs + o + extraCross);
+        var maxH = minH + 3;
+        out.innerHTML = 'Orientacyjny dystans: <strong>ok. ' + totalKm + ' km</strong> • Szacowany czas przejazdu door-to-door: <strong>' + minH + '–' + maxH + ' godz.</strong><br><span style="color:#374151">' + d.note + '</span>';
+      }
+
+      [orig, dest, cross].forEach(function (el) { el.addEventListener('change', calc); });
+      calc();
+    })();
+  </script>
+</body>
+</html>
